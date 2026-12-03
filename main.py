@@ -44,8 +44,7 @@ def main():
 
     # Задание 5. Булева маска.
     print("\nЗадание 5. Фильтрация маской")
-    rng = np.random.default_rng(seed=42)
-    randoms = rng.integers(1, 101, size=100)
+    randoms = np.random.randint(1, 101, size=100)
     mask = randoms > 50
     big = randoms[mask]
     print("Всего чисел:", randoms.size)
